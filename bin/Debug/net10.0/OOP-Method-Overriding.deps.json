@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "OOP-Method-Overriding/1.0.0": {
+        "runtime": {
+          "OOP-Method-Overriding.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "OOP-Method-Overriding/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

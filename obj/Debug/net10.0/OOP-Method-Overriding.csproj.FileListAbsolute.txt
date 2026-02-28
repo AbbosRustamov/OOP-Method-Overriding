@@ -1,0 +1,14 @@
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP-Method-Overriding\bin\Debug\net10.0\OOP-Method-Overriding.exe
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP-Method-Overriding\bin\Debug\net10.0\OOP-Method-Overriding.deps.json
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP-Method-Overriding\bin\Debug\net10.0\OOP-Method-Overriding.runtimeconfig.json
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP-Method-Overriding\bin\Debug\net10.0\OOP-Method-Overriding.dll
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP-Method-Overriding\bin\Debug\net10.0\OOP-Method-Overriding.pdb
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP-Method-Overriding\obj\Debug\net10.0\OOP-Method-Overriding.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP-Method-Overriding\obj\Debug\net10.0\OOP-Method-Overriding.AssemblyInfoInputs.cache
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP-Method-Overriding\obj\Debug\net10.0\OOP-Method-Overriding.AssemblyInfo.cs
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP-Method-Overriding\obj\Debug\net10.0\OOP-Method-Overriding.csproj.CoreCompileInputs.cache
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP-Method-Overriding\obj\Debug\net10.0\OOP-Method-Overriding.dll
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP-Method-Overriding\obj\Debug\net10.0\refint\OOP-Method-Overriding.dll
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP-Method-Overriding\obj\Debug\net10.0\OOP-Method-Overriding.pdb
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP-Method-Overriding\obj\Debug\net10.0\OOP-Method-Overriding.genruntimeconfig.cache
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP-Method-Overriding\obj\Debug\net10.0\ref\OOP-Method-Overriding.dll
